@@ -1,0 +1,155 @@
+[
+  {
+    "id": "register-server-only",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": true,
+      "absent": [
+        "identityCsrPEM"
+      ]
+    }
+  },
+  {
+    "id": "register-with-identity",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n",
+      "identityCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBMzCB2QIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEanEqPfV3X1F0\nMtfXpxbrtg8yJhLo5PnDCUlBD7sOA4/PIbFl7z15tbbPAA5AQ+6pYYG3apKsfRbc\nbpkb92i4oqB3MHUGCSqGSIb3DQEJDjFoMGYwPwYDVR0RAQH/BDUwM4IRYWdlbnQu\nZXhhbXBsZS5jb22GHmFuczovL3YxLjIuMy5hZ2VudC5leGFtcGxlLmNvbTAOBgNV\nHQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCgYIKoZIzj0EAwIDSQAw\nRgIhAL7VHHxgpZVQ6NX4tIJg7eikk/txcMYcHUy417q0YiK+AiEAk3R1bySIg4QL\nsLKAW9eTJyXasmYe8Qv0TgCA4bO/tzo=\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "register-version-required",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "register-identity-null",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n",
+      "identityCsrPEM": null
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "register-wrong-identity-version",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n",
+      "identityCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBMTCB2QIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEanEqPfV3X1F0\nMtfXpxbrtg8yJhLo5PnDCUlBD7sOA4/PIbFl7z15tbbPAA5AQ+6pYYG3apKsfRbc\nbpkb92i4oqB3MHUGCSqGSIb3DQEJDjFoMGYwPwYDVR0RAQH/BDUwM4IRYWdlbnQu\nZXhhbXBsZS5jb22GHmFuczovL3YyLjAuMC5hZ2VudC5leGFtcGxlLmNvbTAOBgNV\nHQ8BAf8EBAMCB4AwEwYDVR0lBAwwCgYIKwYBBQUHAwIwCgYIKoZIzj0EAwIDRwAw\nRAIgXQ8elSuW6bty0Pva5j2uw/ngqYJEYDbzFIAaAJ925kECIAUh0PEIGuXJNiq0\nfguWUgbdgYeW8S6u4Nkku7xMJlyd\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "register-no-identity-byoc",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n",
+      "identityCertificatePEM": "-----BEGIN CERTIFICATE-----\nMIIB4DCCAYagAwIBAgIBbjAKBggqhkjOPQQDAjAeMRwwGgYDVQQDDBNUZXN0IEFO\nUyBwcml2YXRlIENBMCAXDTI0MDEwMTAwMDAwMFoYDzIwNTAwMTAxMDAwMDAwWjAc\nMRowGAYDVQQDDBFhZ2VudC5leGFtcGxlLmNvbTBZMBMGByqGSM49AgEGCCqGSM49\nAwEHA0IABGpxKj31d19RdDLX16cW67YPMiYS6OT5wwlJQQ+7DgOPzyGxZe89ebW2\nzwAOQEPuqWGBt2qSrH0W3G6ZG/douKKjgbQwgbEwDAYDVR0TAQH/BAIwADAdBgNV\nHQ4EFgQUJ8NWOkQU/mnt2MwxObPFhpgh+WwwPAYDVR0RBDUwM4IRYWdlbnQuZXhh\nbXBsZS5jb22GHmFuczovL3YxLjIuMy5hZ2VudC5leGFtcGxlLmNvbTATBgNVHSUE\nDDAKBggrBgEFBQcDAjAOBgNVHQ8BAf8EBAMCB4AwHwYDVR0jBBgwFoAU7si/wxBf\nz2heCoGug51xLiYl48swCgYIKoZIzj0EAwIDSAAwRQIhAM+bMw+7QeVBXFnnOPzm\n7cn+Kc0u5XJubqiGhxHju4TKAiB4yt1YU3HBP6XNZhks1Nma4XnlOCDEkcrmddt/\nHB6C2w==\n-----END CERTIFICATE-----\n"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "register-metadata-with-url",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP",
+          "metaDataUrl": "https://agent.example.com/.well-known/card",
+          "metaDataHash": "SHA256:0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "register-metadata-missing-url",
+    "input": {
+      "agentHost": "agent.example.com",
+      "agentDisplayName": "Example",
+      "version": "1.2.3",
+      "endpoints": [
+        {
+          "agentUrl": "https://agent.example.com/mcp",
+          "protocol": "MCP",
+          "metaDataHash": "SHA256:0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "serverCsrPEM": "-----BEGIN CERTIFICATE REQUEST-----\nMIIBEjCBuQIBADAAMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE4bEbNQ2gITH3\n9UWFkGDSuzhvIy/+QhX36CL2bLZyodj8i6Asayf8L4hFTfRq2+7PK4gIYW8RFoe2\nOqnsaB9nnKBXMFUGCSqGSIb3DQEJDjFIMEYwHwYDVR0RAQH/BBUwE4IRYWdlbnQu\nZXhhbXBsZS5jb20wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMB\nMAoGCCqGSM49BAMCA0gAMEUCIDRw5Z8M7HVlp/dx0nTYpQ8u3NwTGsawz4sXONwH\nT+z8AiEAoJoIZ1vUVMzef0I7um7qiHGhPyCRkkCBfg65v66ftR4=\n-----END CERTIFICATE REQUEST-----\n"
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]

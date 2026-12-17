@@ -1,0 +1,242 @@
+[
+  {
+    "id": "badge-server-ok",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-server-version",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.4",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-server-wrong-leaf",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "callee",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-server-warning",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "WARNING",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-server-deprecated",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "DEPRECATED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-server-revoked",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "REVOKED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-server-expired",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "EXPIRED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-server-expired-leaf",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "server",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 2524608001
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-identity-ok",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-identity-version",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.4",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-identity-wrong-leaf",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "callee",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-identity-warning",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "WARNING",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-identity-deprecated",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "DEPRECATED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "badge-identity-revoked",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "REVOKED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-identity-expired",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "EXPIRED",
+      "now": 1793491200
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "badge-identity-expired-leaf",
+    "input": {
+      "artifacts": "caller",
+      "peerLeaf": "caller",
+      "role": "identity",
+      "host": "agent.example.com",
+      "version": "1.2.3",
+      "status": "ACTIVE",
+      "now": 2524608001
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]

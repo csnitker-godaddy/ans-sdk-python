@@ -1,0 +1,682 @@
+[
+  {
+    "id": "identity-did-key",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..6QCZF5HrJVIYqHZz89RAJACMWDgT6AwsKD5wnflupzerQadpP6fWMOEVkQyt4EoGPbRJ8galVEs3DE5BOi6o6Q",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..hSYn6VpcqGX6w55BMWqi44OZQXHr6_HGhehUhT5utClhtHX8IqT8_LninPzFRN9xIL9ccZcb36OilT0i80cNAg",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:key",
+              "value": "did:key:z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-key-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:key:z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd#z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd",
+                    "type": "Multikey",
+                    "controller": "did:key:z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd",
+                    "publicKeyMultibase": "z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd"
+                  },
+                  "signedProof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRpZDprZXk6ejZNa2VoUmdmN3lKYmdhR2ZZc2RvQXNLZEJQRTNkajJDWWhvd1FkY2pxU0pndlZkI3o2TWtlaFJnZjd5SmJnYUdmWXNkb0FzS2RCUEUzZGoyQ1lob3dRZGNqcVNKZ3ZWZCJ9.eyJpZGVudGlmaWVyIjoiZGlkOmtleTp6Nk1rZWhSZ2Y3eUpiZ2FHZllzZG9Bc0tkQlBFM2RqMkNZaG93UWRjanFTSmd2VmQiLCJpZGVudGl0eUlkIjoiMDE5M2YwYzUtN2IyZS03YTQxLTljM2QtMmY5YTFlNGI2ZDgwIiwibm9uY2UiOiJBQUVDQXdRRkJnY0lDUW9MREEwT0R4QVJFaE1VRlJZWEdCa2FHeHdkSGg4IiwicHVycG9zZSI6ImFuczppZGVudGl0eS1wcm9vZjp2MSIsInJhSWQiOiJodHRwczovL3JhLmV4YW1wbGUiLCJzY2hlbWUiOiJkaWQ6a2V5In0.JbyUm4QV5_Jx2hj_mxG_QNE0ad4-i3YbOIuIWJjbpPSEXa4heiug5TOR3XGIhO5tRe4KSDVHkYm2RrNN-mHGAA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:key:z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd#z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd",
+            "type": "Multikey",
+            "controller": "did:key:z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd",
+            "publicKeyMultibase": "z6MkehRgf7yJbgaGfYsdoAsKdBPE3dj2CYhowQdcjqSJgvVd"
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      }
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "identity-did-web",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..BX7hXg2KZ2qDYJyRL3MJH3fw7AqiOaSQ4OHX5Z2fA95Od4h21fm4qTkOOMuOD0Yqolc-r74o3VTmK6bFpthskA",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..zw5o0v47JJKvfGs4PcG3gnbdwOKFsktL-cjm0ausYIkuDb8D6mOYNWMM1GcTh4Ekg4q1LdAggxpjHjvbos9qhQ",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-web-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      }
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "identity-configured-ra",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..aMOK_jQ1lJ4nOgPzoSzkRElnCUje3j-3MhV5AzCt8Im6e-wrBbHj1JQX8smewcmZoPs48i5dgCOtvgS6o9Ct0Q",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..RpNR_uCVPyi2qrVbeSS0JJzs4hNj2VDKFuEIZ0Ah-qemWteMBshmxO1WfxEsoQdQVBtQ1Qw5reb5FccJIC7Agg",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      },
+      "raId": "https://ra.example"
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "identity-no-ra",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..aMOK_jQ1lJ4nOgPzoSzkRElnCUje3j-3MhV5AzCt8Im6e-wrBbHj1JQX8smewcmZoPs48i5dgCOtvgS6o9Ct0Q",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..RpNR_uCVPyi2qrVbeSS0JJzs4hNj2VDKFuEIZ0Ah-qemWteMBshmxO1WfxEsoQdQVBtQ1Qw5reb5FccJIC7Agg",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "identity-bad-operator-signature",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..pFmU6SMrDs4haE-fEfGbVE26wISe6qT2r1CRwKJxDpRlYUH19Xm2GzNE0PGLzZzbxZd2tbgLxkZBqXUhj30nIw",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..pYrB6xOD7DiKdCJidpGVBIKZfxxCtfbypKzx_xdw1G84eVqPf02FU3rJJ2e8Iqw0mRLgbhJjCbR4d2jYm7rtBA",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-web-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "identity-wrong-method",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..aseA06g5PsU5u6WDi366ot4bpiLl6vNNXT5LGA9CyxN49If7wKVy15m-A76cF41CdKa2NeGkXao548EJGvOhPg",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9.._csge1gJfU6ho6XVJHZov_vQHxiHZO2-bMSZmncwtpKHUIVoF1Cq6nm_3NKkVQgDA6HKZsqEIt0UXAEqTghyfQ",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-key-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      }
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "identity-previous-key-source",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..ZQ-KQL_0d5sVhuxoWal_SgUYKGp1yAcDnLfrcnSBvuvySBQVYlC83HYU7bKDjBo6534qrzp_me1VUWdkc3jOKg",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000002",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..Ub-5FlAaJbQcdwDDmP9oHleCMw6mkCXdALiURIKcqVb0dAEC52PHFZRhnFtvoIpgE1et4TAyjMrAPDw0DyQJ_A",
+            "event": {
+              "eventType": "IDENTITY_UPDATED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-web-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiZUhoNGVIaDRlSGg0ZUhoNGVIaDRlSGg0ZUhoNGVIaDRlSGg0ZUhoNGVIZyIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.ABwZTeLVI7fQsWtN5jG7vGewRzpHHzK_Udr3uvWOkN3ruhMpTEp0ts9l6XNDF_pVoGprVwysl4x2CD2se8agXQ"
+                }
+              ],
+              "previousValue": "did:web:id.example.com:User"
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      },
+      "prior": [
+        {
+          "status": "VERIFIED",
+          "schemaVersion": "V2",
+          "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..BX7hXg2KZ2qDYJyRL3MJH3fw7AqiOaSQ4OHX5Z2fA95Od4h21fm4qTkOOMuOD0Yqolc-r74o3VTmK6bFpthskA",
+          "payload": {
+            "logId": "019a8716-4400-7a16-9000-000000000001",
+            "producer": {
+              "keyId": "ra",
+              "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..zw5o0v47JJKvfGs4PcG3gnbdwOKFsktL-cjm0ausYIkuDb8D6mOYNWMM1GcTh4Ekg4q1LdAggxpjHjvbos9qhQ",
+              "event": {
+                "eventType": "IDENTITY_VERIFIED",
+                "kind": "did:web",
+                "value": "did:web:id.example.com:User",
+                "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+                "timestamp": "2026-11-01T00:00:00Z",
+                "verifiedAt": "2026-11-01T00:00:00Z",
+                "providerId": "owner",
+                "raId": "https://ra.example",
+                "proofMethod": "did-web-sig",
+                "keys": [
+                  {
+                    "verificationMethod": {
+                      "id": "did:web:id.example.com:User#key-1",
+                      "type": "JsonWebKey2020",
+                      "controller": "did:web:id.example.com:User",
+                      "publicKeyJwk": {
+                        "kty": "EC",
+                        "crv": "P-256",
+                        "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                        "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                      }
+                    },
+                    "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                  }
+                ]
+              }
+            }
+          },
+          "keys": [
+            {
+              "id": "did:web:id.example.com:User#key-1",
+              "type": "JsonWebKey2020",
+              "controller": "did:web:id.example.com:User",
+              "publicKeyJwk": {
+                "kty": "EC",
+                "crv": "P-256",
+                "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+              }
+            }
+          ],
+          "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+        }
+      ]
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "identity-updated-key-source",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..ZQ-KQL_0d5sVhuxoWal_SgUYKGp1yAcDnLfrcnSBvuvySBQVYlC83HYU7bKDjBo6534qrzp_me1VUWdkc3jOKg",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000002",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..Ub-5FlAaJbQcdwDDmP9oHleCMw6mkCXdALiURIKcqVb0dAEC52PHFZRhnFtvoIpgE1et4TAyjMrAPDw0DyQJ_A",
+            "event": {
+              "eventType": "IDENTITY_UPDATED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-web-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiZUhoNGVIaDRlSGg0ZUhoNGVIaDRlSGg0ZUhoNGVIaDRlSGg0ZUhoNGVIZyIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.ABwZTeLVI7fQsWtN5jG7vGewRzpHHzK_Udr3uvWOkN3ruhMpTEp0ts9l6XNDF_pVoGprVwysl4x2CD2se8agXQ"
+                }
+              ],
+              "previousValue": "did:web:id.example.com:User"
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000002"
+      },
+      "prior": [
+        {
+          "status": "VERIFIED",
+          "schemaVersion": "V2",
+          "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..BX7hXg2KZ2qDYJyRL3MJH3fw7AqiOaSQ4OHX5Z2fA95Od4h21fm4qTkOOMuOD0Yqolc-r74o3VTmK6bFpthskA",
+          "payload": {
+            "logId": "019a8716-4400-7a16-9000-000000000001",
+            "producer": {
+              "keyId": "ra",
+              "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..zw5o0v47JJKvfGs4PcG3gnbdwOKFsktL-cjm0ausYIkuDb8D6mOYNWMM1GcTh4Ekg4q1LdAggxpjHjvbos9qhQ",
+              "event": {
+                "eventType": "IDENTITY_VERIFIED",
+                "kind": "did:web",
+                "value": "did:web:id.example.com:User",
+                "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+                "timestamp": "2026-11-01T00:00:00Z",
+                "verifiedAt": "2026-11-01T00:00:00Z",
+                "providerId": "owner",
+                "raId": "https://ra.example",
+                "proofMethod": "did-web-sig",
+                "keys": [
+                  {
+                    "verificationMethod": {
+                      "id": "did:web:id.example.com:User#key-1",
+                      "type": "JsonWebKey2020",
+                      "controller": "did:web:id.example.com:User",
+                      "publicKeyJwk": {
+                        "kty": "EC",
+                        "crv": "P-256",
+                        "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                        "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                      }
+                    },
+                    "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                  }
+                ]
+              }
+            }
+          },
+          "keys": [
+            {
+              "id": "did:web:id.example.com:User#key-1",
+              "type": "JsonWebKey2020",
+              "controller": "did:web:id.example.com:User",
+              "publicKeyJwk": {
+                "kty": "EC",
+                "crv": "P-256",
+                "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+              }
+            }
+          ],
+          "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+        }
+      ]
+    },
+    "expected": {
+      "valid": true
+    }
+  },
+  {
+    "id": "identity-revoked-then-late-proof",
+    "input": {
+      "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+      "badge": {
+        "status": "VERIFIED",
+        "schemaVersion": "V2",
+        "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..BX7hXg2KZ2qDYJyRL3MJH3fw7AqiOaSQ4OHX5Z2fA95Od4h21fm4qTkOOMuOD0Yqolc-r74o3VTmK6bFpthskA",
+        "payload": {
+          "logId": "019a8716-4400-7a16-9000-000000000001",
+          "producer": {
+            "keyId": "ra",
+            "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..zw5o0v47JJKvfGs4PcG3gnbdwOKFsktL-cjm0ausYIkuDb8D6mOYNWMM1GcTh4Ekg4q1LdAggxpjHjvbos9qhQ",
+            "event": {
+              "eventType": "IDENTITY_VERIFIED",
+              "kind": "did:web",
+              "value": "did:web:id.example.com:User",
+              "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+              "timestamp": "2026-11-01T00:00:00Z",
+              "verifiedAt": "2026-11-01T00:00:00Z",
+              "providerId": "owner",
+              "raId": "https://ra.example",
+              "proofMethod": "did-web-sig",
+              "keys": [
+                {
+                  "verificationMethod": {
+                    "id": "did:web:id.example.com:User#key-1",
+                    "type": "JsonWebKey2020",
+                    "controller": "did:web:id.example.com:User",
+                    "publicKeyJwk": {
+                      "kty": "EC",
+                      "crv": "P-256",
+                      "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+                      "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+                    }
+                  },
+                  "signedProof": "eyJhbGciOiJFUzI1NiIsImtpZCI6ImRpZDp3ZWI6aWQuZXhhbXBsZS5jb206VXNlciNrZXktMSJ9.eyJpZGVudGlmaWVyIjoiZGlkOndlYjppZC5leGFtcGxlLmNvbTpVc2VyIiwiaWRlbnRpdHlJZCI6IjAxOTNmMGM1LTdiMmUtN2E0MS05YzNkLTJmOWExZTRiNmQ4MCIsIm5vbmNlIjoiQUFFQ0F3UUZCZ2NJQ1FvTERBME9EeEFSRWhNVUZSWVhHQmthR3h3ZEhoOCIsInB1cnBvc2UiOiJhbnM6aWRlbnRpdHktcHJvb2Y6djEiLCJyYUlkIjoiaHR0cHM6Ly9yYS5leGFtcGxlIiwic2NoZW1lIjoiZGlkOndlYiJ9.mUxOJvlqg9MyHiugH1hIiiHVT0Qnqow3nOhKpjMiIp6tI9iz29sG4br71GnuqSwPo-ECJpBAmUb0yQQcxr0jKA"
+                }
+              ]
+            }
+          }
+        },
+        "keys": [
+          {
+            "id": "did:web:id.example.com:User#key-1",
+            "type": "JsonWebKey2020",
+            "controller": "did:web:id.example.com:User",
+            "publicKeyJwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "anEqPfV3X1F0MtfXpxbrtg8yJhLo5PnDCUlBD7sOA48",
+              "y": "zyGxZe89ebW2zwAOQEPuqWGBt2qSrH0W3G6ZG_douKI"
+            }
+          }
+        ],
+        "keysLogId": "019a8716-4400-7a16-9000-000000000001"
+      },
+      "prior": [
+        {
+          "status": "REVOKED",
+          "schemaVersion": "V2",
+          "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6IjIzMDhkNjg0In0..oAn7P5oi5HweSyZr2-y3yeKty--3dN8VF5h2fj8qZDP__4FhH3x-DSe_DoOTklSGk_DvmoqeG5XPvG2lr8vbzw",
+          "payload": {
+            "logId": "019a8716-4400-7a16-9000-000000000003",
+            "producer": {
+              "keyId": "ra",
+              "signature": "eyJhbGciOiJFUzI1NiIsImtpZCI6InJhIiwicmFpZCI6Imh0dHBzOi8vcmEuZXhhbXBsZSJ9..vE9IsIFW7hAmIE9uqotCICYHJd0BX5et1JZCO9lj7nblcoEL1xj8ytVXRKck0YifIBN5HNLWtzEA8KN9PMH8Zg",
+              "event": {
+                "eventType": "IDENTITY_REVOKED",
+                "kind": "did:web",
+                "value": "did:web:id.example.com:User",
+                "identityId": "0193f0c5-7b2e-7a41-9c3d-2f9a1e4b6d80",
+                "timestamp": "2026-11-01T00:00:00Z",
+                "raId": "https://ra.example",
+                "revokedAt": "2026-11-01T00:00:00Z"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]

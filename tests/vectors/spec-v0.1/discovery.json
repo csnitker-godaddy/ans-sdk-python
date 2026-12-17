@@ -1,0 +1,85 @@
+[
+  {
+    "id": "http-svcb",
+    "input": {
+      "host": "agent.example.com",
+      "type": "SVCB",
+      "value": "1 . alpn=x-http port=8443 key65402=x-http"
+    },
+    "expected": {
+      "valid": true,
+      "protocol": "HTTP-API",
+      "port": 8443,
+      "version": null
+    }
+  },
+  {
+    "id": "txt",
+    "input": {
+      "host": "agent.example.com",
+      "type": "TXT",
+      "value": "v=ans1; version=v1.2.3; p=http-api; mode=direct; url=https://agent.example.com:8443/rpc"
+    },
+    "expected": {
+      "valid": true,
+      "protocol": "HTTP-API",
+      "port": 8443,
+      "version": "1.2.3"
+    }
+  },
+  {
+    "id": "wrong-authority",
+    "input": {
+      "host": "agent.example.com",
+      "type": "TXT",
+      "value": "v=ans1; version=v1.2.3; p=a2a; mode=direct; url=https://other.example.com"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "alias",
+    "input": {
+      "host": "agent.example.com",
+      "type": "SVCB",
+      "value": "0 alias.example.com."
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "missing-bap",
+    "input": {
+      "host": "agent.example.com",
+      "type": "SVCB",
+      "value": "1 . alpn=mcp port=443"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "bad-cap",
+    "input": {
+      "host": "agent.example.com",
+      "type": "SVCB",
+      "value": "1 . alpn=a2a port=443 key65400=http://agent.example.com/card key65402=a2a"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "ambiguous",
+    "input": {
+      "host": "agent.example.com",
+      "type": "TXT",
+      "value": "v=ans1; version=v1.2.3; version=v2.0.0; p=mcp; mode=direct; url=https://agent.example.com/mcp"
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]

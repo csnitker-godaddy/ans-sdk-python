@@ -1,0 +1,145 @@
+[
+  {
+    "id": "versioned",
+    "input": {
+      "name": "ans://v1.2.3.agent.example.com"
+    },
+    "expected": {
+      "valid": true,
+      "host": "agent.example.com",
+      "version": "1.2.3"
+    }
+  },
+  {
+    "id": "unversioned",
+    "input": {
+      "name": "ans://agent.example.com"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "mixed-case-host",
+    "input": {
+      "name": "ans://v1.2.3.Example.COM"
+    },
+    "expected": {
+      "valid": true,
+      "host": "example.com",
+      "version": "1.2.3"
+    }
+  },
+  {
+    "id": "zero-version",
+    "input": {
+      "name": "ans://v0.0.0.a.io"
+    },
+    "expected": {
+      "valid": true,
+      "host": "a.io",
+      "version": "0.0.0"
+    }
+  },
+  {
+    "id": "one-label",
+    "input": {
+      "name": "ans://v1.2.3.localhost"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "trailing-dot",
+    "input": {
+      "name": "ans://v1.2.3.agent.example.com."
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "leading-zero",
+    "input": {
+      "name": "ans://v01.2.3.example.com"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "prerelease",
+    "input": {
+      "name": "ans://v1.2.3-rc.1.example.com"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "port",
+    "input": {
+      "name": "ans://v1.2.3.example.com:123"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "trailing-hyphen",
+    "input": {
+      "name": "ans://v1.2.3.a-.example.com"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "ip-literal",
+    "input": {
+      "name": "ans://v1.2.3.127.0.0.1"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "a-label",
+    "input": {
+      "name": "ans://v1.2.3.xn--bcher-kva.example"
+    },
+    "expected": {
+      "valid": true,
+      "host": "xn--bcher-kva.example",
+      "version": "1.2.3"
+    }
+  },
+  {
+    "id": "long-label",
+    "input": {
+      "name": "ans://v1.2.3.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "long-host",
+    "input": {
+      "name": "ans://v1.2.3.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.ab"
+    },
+    "expected": {
+      "valid": false
+    }
+  },
+  {
+    "id": "host-required",
+    "input": {
+      "name": "ans://v1.2.3"
+    },
+    "expected": {
+      "valid": false
+    }
+  }
+]

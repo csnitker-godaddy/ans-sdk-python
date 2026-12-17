@@ -1,0 +1,61 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ans-sdk-python"
+version = "0.1.0.dev0"
+description = "Async Agent Name Service client and offline verifier for ANS spec-v0.1"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*", "NOTICE"]
+dependencies = [
+    "cbor2>=6.3",
+    "cryptography>=45",
+    "dnspython>=2.7",
+    "h11>=0.16",
+    "httpx>=0.28,<1",
+    "pydantic>=2.11,<3",
+    "rfc8785>=0.1.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.2",
+    "hatchling>=1.27",
+    "jsonschema>=4.23",
+    "mypy>=1.15",
+    "PyYAML>=6.0",
+    "pytest>=8.3",
+    "pytest-asyncio>=1",
+    "ruff>=0.12",
+    "types-jsonschema",
+    "types-PyYAML",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ans_sdk"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/examples", "/tests", "/*.md", "/LICENSE*", "/NOTICE"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+plugins = ["pydantic.mypy"]
+
+[tool.pydantic-mypy]
+init_typed = true
+init_forbid_extra = true
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "ASYNC", "RUF"]
